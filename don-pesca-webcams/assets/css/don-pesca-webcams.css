@@ -1,0 +1,134 @@
+.don-pesca-viewer,
+.don-pesca-admin {
+  box-sizing: border-box;
+}
+
+.don-pesca-viewer {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+  background: linear-gradient(180deg, #f5f8fb 0%, #e8eef5 100%);
+  border: 1px solid #d2dbe6;
+  border-radius: 18px;
+}
+
+.don-pesca-viewer-controls label,
+.don-pesca-admin-grid label span {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.don-pesca-viewer-select,
+.don-pesca-admin-grid input,
+.don-pesca-admin-grid textarea,
+.don-pesca-admin-grid select {
+  width: 100%;
+  max-width: 100%;
+}
+
+.don-pesca-viewer-select {
+  padding: 0.75rem 0.9rem;
+  border: 1px solid #b7c6d8;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.don-pesca-viewer-stage {
+  overflow: hidden;
+  min-height: var(--don-pesca-height, 560px);
+  border-radius: 16px;
+  background: #0f1720;
+}
+
+.don-pesca-viewer-canvas,
+.don-pesca-viewer-media {
+  width: 100%;
+  height: var(--don-pesca-height, 560px);
+}
+
+.don-pesca-viewer-media {
+  display: block;
+  border: 0;
+  background: #0f1720;
+}
+
+.don-pesca-viewer-image {
+  object-fit: cover;
+}
+
+.don-pesca-viewer-title {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.don-pesca-viewer-subtitle,
+.don-pesca-viewer-link {
+  margin: 0.2rem 0 0;
+}
+
+.don-pesca-admin-card,
+.don-pesca-admin-row {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #dcdcde;
+  border-radius: 12px;
+}
+
+.don-pesca-admin-toolbar {
+  display: flex;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.don-pesca-admin-row-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.don-pesca-admin-row-header h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.don-pesca-admin-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.don-pesca-admin-grid-full {
+  grid-column: 1 / -1;
+}
+
+.don-pesca-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.don-pesca-checkbox span {
+  margin: 0;
+}
+
+@media (max-width: 782px) {
+  .don-pesca-admin-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .don-pesca-viewer {
+    padding: 0.8rem;
+  }
+
+  .don-pesca-viewer-stage,
+  .don-pesca-viewer-canvas,
+  .don-pesca-viewer-media {
+    min-height: 360px;
+    height: 360px;
+  }
+}
